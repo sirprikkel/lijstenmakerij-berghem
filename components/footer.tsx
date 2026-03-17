@@ -1,10 +1,10 @@
 import Link from "next/link"
 
 const footerLinks = [
-  { label: "Producten", href: "#producten" },
+  { label: "Diensten", href: "#diensten" },
   { label: "Over Ons", href: "#over-ons" },
   { label: "Werkwijze", href: "#werkwijze" },
-  { label: "Nieuws", href: "#nieuws" },
+  { label: "Galerij", href: "#galerij" },
   { label: "Contact", href: "#contact" },
 ]
 
@@ -23,11 +23,11 @@ export function Footer() {
             href="/"
             className="text-xs font-medium tracking-[0.3em] uppercase text-foreground"
           >
-            ZwartStaal
+            Lijstenmakerij Berghem
           </Link>
           <p className="text-sm leading-[1.75] text-muted-foreground mt-5 max-w-xs">
-            Hoogwaardige zwarte stalen producten op maat gemaakt in Nederland. Stalen deuren,
-            tafelpoten, fotolijsten en wanddecoratie sinds 2018.
+            Ambachtelijke lijstenmakerij aan huis in Berghem. Fotolijsten, schilderijlijsten,
+            passe-partouts en restauratie met persoonlijke aandacht.
           </p>
         </div>
 
@@ -68,10 +68,10 @@ export function Footer() {
 
       <div className="flex flex-col md:flex-row items-start md:items-center justify-between pt-8 border-t border-border gap-4">
         <p className="text-[11px] tracking-[0.1em] text-muted-foreground/50">
-          {"ZwartStaal. Alle rechten voorbehouden."}
+          {"Lijstenmakerij Berghem. Alle rechten voorbehouden."}
         </p>
         <p className="text-[11px] tracking-[0.1em] text-muted-foreground/50">
-          Rotterdam & Ridderkerk
+          Berghem, gemeente Oss
         </p>
       </div>
     </footer>

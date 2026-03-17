@@ -6,32 +6,32 @@ import { useScrollReveal } from "@/hooks/use-scroll-reveal"
 
 const projects = [
   {
-    title: "Stalen Schuifdeuren",
-    category: "Interieur",
+    title: "Maatwerklijsten met Glas",
+    category: "Inlijsten",
     year: "2024",
-    location: "Amsterdam",
-    image: "/project-schuifdeuren.jpg",
+    location: "Berghem",
+    image: "/dienst-inlijsten-glas.jpg",
   },
   {
-    title: "Stalen Taatsdeuren",
-    category: "Interieur",
+    title: "Schilderijen Inlijsten",
+    category: "Inlijsten",
     year: "2023",
-    location: "Rotterdam",
-    image: "/project-taatsdeuren.webp",
+    location: "Berghem",
+    image: "/dienst-inlijsten.jpg",
   },
   {
-    title: "Zwart Stalen Fotolijsten",
-    category: "Decoratie",
+    title: "Doeken Opspannen",
+    category: "Restauratie",
     year: "2023",
-    location: "Utrecht",
-    image: "/project-fotolijsten.webp",
+    location: "Berghem",
+    image: "/dienst-opspannen.jpg",
   },
   {
-    title: "Metalen Wanddecoratie",
-    category: "Decoratie",
+    title: "Passe-partouts Op Maat",
+    category: "Inlijsten",
     year: "2022",
-    location: "Den Haag",
-    image: "/project-wanddecoratie.webp",
+    location: "Berghem",
+    image: "/dienst-doeken.jpg",
   },
 ]
 
@@ -86,7 +86,7 @@ export function ProjectsSection() {
   const { ref, isVisible } = useScrollReveal(0.05)
 
   return (
-    <section id="producten" className="px-6 py-28 md:px-12 lg:px-20 md:py-36">
+    <section id="diensten" className="px-6 py-28 md:px-12 lg:px-20 md:py-36">
       <div
         ref={ref}
         className={`flex flex-col md:flex-row md:items-end justify-between mb-20 pb-6 border-b border-border transition-all duration-700 ${
@@ -95,14 +95,14 @@ export function ProjectsSection() {
       >
         <div>
           <p className="text-[11px] tracking-[0.3em] uppercase text-muted-foreground mb-3">
-            Uitgelicht Werk
+            Wat Wij Doen
           </p>
           <h2 className="text-3xl md:text-[2.75rem] font-extralight tracking-tight text-foreground">
-            Producten
+            Diensten
           </h2>
         </div>
         <span className="text-[11px] tracking-[0.15em] text-muted-foreground/50 mt-4 md:mt-0">
-          ({String(projects.length).padStart(2, "0")}) Producten
+          ({String(projects.length).padStart(2, "0")}) Diensten
         </span>
       </div>
 

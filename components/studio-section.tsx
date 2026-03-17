@@ -3,9 +3,9 @@
 import { useScrollReveal } from "@/hooks/use-scroll-reveal"
 
 const stats = [
-  { value: "350+", label: "Producten Geleverd" },
-  { value: "8", label: "Jaar Ervaring" },
-  { value: "100%", label: "Maatwerk" },
+  { value: "1500+", label: "Profielen Beschikbaar" },
+  { value: "15+", label: "Jaar Ervaring" },
+  { value: "100%", label: "Op Maat" },
 ]
 
 export function StudioSection() {
@@ -25,7 +25,7 @@ export function StudioSection() {
             Over Ons
           </p>
           <h2 className="text-3xl md:text-4xl lg:text-[2.75rem] font-extralight leading-[1.15] tracking-tight text-balance">
-            Wij geloven dat zwart staal de meest verfijnde manier is om een interieur te transformeren
+            Met persoonlijke aandacht voor u en uw werk
           </h2>
         </div>
 
@@ -37,15 +37,15 @@ export function StudioSection() {
         >
           <div className="flex flex-col gap-6 max-w-lg">
             <p className="text-sm leading-[1.75] text-background/55">
-              Opgericht in 2018, is ZwartStaal een ambachtelijk bedrijf gebouwd op de overtuiging
-              dat doordacht ontworpen stalen producten niet alleen ruimtes transformeren, maar ook
-              het dagelijks leven verrijken. Ons werk omvat stalen deuren, tafelpoten, fotolijsten
-              en wanddecoratie voor particulieren en bedrijven door heel Nederland.
+              Joachim en Carroline van Dijk runnen samen twee ambachten onder één dak in Berghem.
+              Gedurende meer dan 15 jaar verzorgt Joachim vakkundig inlijstwerk voor particulieren,
+              kunstenaars en organisaties zoals Museum Jan Cunen en Jumbo. De aangrenzende garage
+              is omgebouwd tot een sfeervolle showroom.
             </p>
             <p className="text-sm leading-[1.75] text-background/55">
-              Elk project begint met luisteren. Wij bestuderen de ruimte, het licht, de manier
-              waarop mensen zich door een interieur bewegen. Vanuit dit begrip creëren wij
-              stalen producten die zowel functioneel als verrassend mooi zijn.
+              Wij werken met hand- en machineprecisie, uitsluitend met zuurvrije hoogwaardige
+              materialen van Larson Juhl. Van modern tot traditioneel, van schilderijglas tot
+              museum artglas — korte lijntjes, persoonlijke service en scherpe prijzen.
             </p>
           </div>
 

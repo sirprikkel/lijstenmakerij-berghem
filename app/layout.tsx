@@ -7,8 +7,8 @@ import './globals.css'
 const inter = Inter({ subsets: ['latin'], variable: '--font-inter' })
 
 export const metadata: Metadata = {
-  title: 'ZwartStaal — Hoogwaardige Zwarte Stalen Producten',
-  description: 'Specialist in maatwerk zwart stalen deuren, tafelpoten, fotolijsten en wanddecoratie. Vakmanschap uit Nederland sinds 2018.',
+  title: 'Lijstenmakerij Berghem — Vakkundig Inlijstwerk Op Maat',
+  description: 'Ambachtelijke lijstenmakerij in Berghem. Fotolijsten, schilderijlijsten, passe-partouts en doeken opspannen. Persoonlijke service door Joachim van Dijk.',
 }
 
 export const viewport: Viewport = {

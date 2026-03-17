@@ -5,27 +5,27 @@ import { useScrollReveal } from "@/hooks/use-scroll-reveal"
 const principles = [
   {
     number: "01",
-    title: "Vakmanschap Eerst",
+    title: "Persoonlijk Advies",
     description:
-      "Elk stalen product wordt met de hand vervaardigd in onze eigen werkplaats. Wij combineren traditionele smeedtechnieken met moderne precisie voor een onberispelijk resultaat.",
+      "Elk inlijstproject begint met een persoonlijk gesprek. Wij kijken samen naar uw werk en adviseren over de beste lijst, het glas en de afwerking.",
   },
   {
     number: "02",
-    title: "Materiaal Eerlijkheid",
+    title: "Museale Kwaliteit",
     description:
-      "Wij laten zwart staal spreken in zijn puurste vorm. Geen onnodige opsmuk, maar eerlijke materialen die karakter en warmte uitstralen in elke ruimte.",
+      "Wij werken uitsluitend met zuurvrije, hoogwaardige materialen. Van Larson Juhl profielen tot museum artglas — uw werk verdient het beste.",
   },
   {
     number: "03",
-    title: "Op Maat Gemaakt",
+    title: "Volledig Op Maat",
     description:
-      "Elk project is uniek. Wij ontwerpen en produceren volledig op maat, afgestemd op uw ruimte, stijl en persoonlijke wensen.",
+      "Keuze uit meer dan 1500 profielen in elke stijl. Van modern tot klassiek, van breed tot smal. Elk werk krijgt de lijst die het verdient.",
   },
   {
     number: "04",
-    title: "Tijdloos Ontwerp",
+    title: "Echt, Eerlijk, Duurzaam",
     description:
-      "Wij maken producten die generaties meegaan. Zwart staal wordt alleen maar mooier met de tijd en voegt blijvende waarde toe aan uw interieur.",
+      "Geen massaproductie maar ambachtelijk maatwerk. Korte lijntjes, eerlijke prijzen en een resultaat waar u jarenlang van geniet.",
   },
 ]
 

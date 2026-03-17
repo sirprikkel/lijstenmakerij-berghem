@@ -5,10 +5,10 @@ import Link from "next/link"
 import { Menu, X } from "lucide-react"
 
 const navLinks = [
-  { label: "Producten", href: "#producten" },
+  { label: "Diensten", href: "#diensten" },
   { label: "Over Ons", href: "#over-ons" },
   { label: "Werkwijze", href: "#werkwijze" },
-  { label: "Nieuws", href: "#nieuws" },
+  { label: "Galerij", href: "#galerij" },
   { label: "Contact", href: "#contact" },
 ]
 
@@ -42,7 +42,7 @@ export function Navigation() {
             scrolled ? "text-foreground" : "text-background"
           }`}
         >
-          ZwartStaal
+          Lijstenmakerij Berghem
         </Link>
 
         <div className="hidden md:flex items-center gap-10">

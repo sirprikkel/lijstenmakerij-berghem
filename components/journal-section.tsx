@@ -5,24 +5,24 @@ import { useScrollReveal } from "@/hooks/use-scroll-reveal"
 
 const entries = [
   {
-    date: "Jan 2026",
-    title: "ZwartStaal levert maatwerk stalen deuren voor Villa Amsterdam-Zuid",
-    tag: "Nieuws",
+    date: "2024",
+    title: "Restauratie antieke lijsten voor Museum Jan Cunen",
+    tag: "Museum",
   },
   {
-    date: "Dec 2025",
-    title: "Over Vakmanschap: Een Gesprek met ZwartStaal",
-    tag: "Interview",
+    date: "2024",
+    title: "Voetbalshirts ingelijst met graveerplaatje",
+    tag: "Sport",
   },
   {
-    date: "Nov 2025",
-    title: "Nieuwe Collectie Industriële Fotolijsten Gelanceerd",
-    tag: "Product",
+    date: "2023",
+    title: "Aquarellen van Hendrik Valk in museumglas",
+    tag: "Kunst",
   },
   {
-    date: "Oct 2025",
-    title: "Trends in Zwart Staal: Van Industrieel naar Tijdloos",
-    tag: "Blog",
+    date: "2023",
+    title: "Groot doek opgespannen op maat spieraam",
+    tag: "Doeken",
   },
 ]
 
@@ -60,7 +60,7 @@ export function JournalSection() {
   const { ref, isVisible } = useScrollReveal(0.05)
 
   return (
-    <section id="nieuws" className="px-6 py-28 md:px-12 lg:px-20 md:py-36">
+    <section id="galerij" className="px-6 py-28 md:px-12 lg:px-20 md:py-36">
       <div
         ref={ref}
         className={`mb-20 pb-6 border-b border-border transition-all duration-700 ${
@@ -68,10 +68,10 @@ export function JournalSection() {
         }`}
       >
         <p className="text-[11px] tracking-[0.3em] uppercase text-muted-foreground mb-3">
-          Nieuws & Blog
+          Recent Werk
         </p>
         <h2 className="text-3xl md:text-[2.75rem] font-extralight tracking-tight text-foreground">
-          Nieuws
+          Galerij
         </h2>
       </div>
 

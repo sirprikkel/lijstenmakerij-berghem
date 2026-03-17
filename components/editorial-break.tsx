@@ -16,8 +16,8 @@ export function EditorialBreak() {
           }`}
         >
           <img
-            src="/editorial-stalen-deur.jpg"
-            alt="Zwart stalen deur in modern interieur"
+            src="/editorial-showroom.jpg"
+            alt="Showroom Lijstenmakerij Berghem met ingelijste werken"
             className="w-full aspect-[16/10] object-cover grayscale hover:grayscale-0 transition-all duration-1000"
           />
         </div>
@@ -29,10 +29,10 @@ export function EditorialBreak() {
         >
           <div className="w-10 h-px bg-foreground/20 mb-8" />
           <blockquote className="text-xl md:text-2xl lg:text-[1.65rem] font-extralight leading-[1.35] tracking-tight text-foreground text-balance">
-            {'"'}Zwart staal is tijdloos — het voegt karakter toe aan elke ruimte en wordt mooier naarmate het ouder wordt.{'"'}
+            {'"'}Elk werk dat waarde voor u heeft, is het waard om goed ingelijst te worden.{'"'}
           </blockquote>
           <p className="text-[11px] tracking-[0.3em] uppercase text-muted-foreground mt-8">
-            Jan de Vries, Oprichter
+            Joachim van Dijk, Lijstenmaker
           </p>
         </div>
       </div>

@@ -37,7 +37,7 @@ export function Hero() {
             }`}
           >
             <p className="text-[11px] tracking-[0.3em] uppercase text-background/50">
-              Est. 2018 — Nederland
+              Vakmanschap in Berghem, gemeente Oss
             </p>
           </div>
 
@@ -47,11 +47,9 @@ export function Hero() {
             }`}
           >
             <h1 className="text-[clamp(2.25rem,6vw,5.5rem)] font-extralight leading-[1.05] tracking-[-0.03em] text-background text-balance">
-              Zwart staal dat
+              De kunst van
               <br className="hidden md:block" />
-              uw interieur
-              <br className="hidden md:block" />
-              transformeert
+              het inlijsten
             </h1>
           </div>
         </div>
