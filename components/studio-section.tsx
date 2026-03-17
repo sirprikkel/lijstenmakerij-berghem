@@ -3,9 +3,9 @@
 import { useScrollReveal } from "@/hooks/use-scroll-reveal"
 
 const stats = [
-  { value: "87", label: "Projects Completed" },
-  { value: "14", label: "International Awards" },
-  { value: "22", label: "Years of Practice" },
+  { value: "350+", label: "Producten Geleverd" },
+  { value: "8", label: "Jaar Ervaring" },
+  { value: "100%", label: "Maatwerk" },
 ]
 
 export function StudioSection() {
@@ -13,7 +13,7 @@ export function StudioSection() {
   const { ref: bodyRef, isVisible: bodyVisible } = useScrollReveal(0.1)
 
   return (
-    <section id="studio" className="px-6 py-28 md:px-12 lg:px-20 md:py-36 bg-foreground text-background">
+    <section id="over-ons" className="px-6 py-28 md:px-12 lg:px-20 md:py-36 bg-foreground text-background">
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-28">
         <div
           ref={headRef}
@@ -22,10 +22,10 @@ export function StudioSection() {
           }`}
         >
           <p className="text-[11px] tracking-[0.3em] uppercase text-background/40 mb-8">
-            About the Studio
+            Over Ons
           </p>
           <h2 className="text-3xl md:text-4xl lg:text-[2.75rem] font-extralight leading-[1.15] tracking-tight text-balance">
-            We believe architecture is the most intimate form of public art
+            Wij geloven dat zwart staal de meest verfijnde manier is om een interieur te transformeren
           </h2>
         </div>
 
@@ -37,15 +37,15 @@ export function StudioSection() {
         >
           <div className="flex flex-col gap-6 max-w-lg">
             <p className="text-sm leading-[1.75] text-background/55">
-              Founded in Stockholm in 2003, Voss Architects is a practice built on the conviction
-              that thoughtful design transforms not just spaces, but the lives unfolding within them.
-              Our work spans residential, cultural, and commercial projects across Scandinavia and
-              Northern Europe.
+              Opgericht in 2018, is ZwartStaal een ambachtelijk bedrijf gebouwd op de overtuiging
+              dat doordacht ontworpen stalen producten niet alleen ruimtes transformeren, maar ook
+              het dagelijks leven verrijken. Ons werk omvat stalen deuren, tafelpoten, fotolijsten
+              en wanddecoratie voor particulieren en bedrijven door heel Nederland.
             </p>
             <p className="text-sm leading-[1.75] text-background/55">
-              Every project begins with listening. We study the site, the light, the way people
-              move through a space. From this understanding, we craft architecture that feels
-              both inevitable and surprising.
+              Elk project begint met luisteren. Wij bestuderen de ruimte, het licht, de manier
+              waarop mensen zich door een interieur bewegen. Vanuit dit begrip creëren wij
+              stalen producten die zowel functioneel als verrassend mooi zijn.
             </p>
           </div>
 

@@ -1,10 +1,10 @@
 import Link from "next/link"
 
 const footerLinks = [
-  { label: "Projects", href: "#projects" },
-  { label: "Studio", href: "#studio" },
-  { label: "Approach", href: "#approach" },
-  { label: "Journal", href: "#journal" },
+  { label: "Producten", href: "#producten" },
+  { label: "Over Ons", href: "#over-ons" },
+  { label: "Werkwijze", href: "#werkwijze" },
+  { label: "Nieuws", href: "#nieuws" },
   { label: "Contact", href: "#contact" },
 ]
 
@@ -23,17 +23,17 @@ export function Footer() {
             href="/"
             className="text-xs font-medium tracking-[0.3em] uppercase text-foreground"
           >
-            Voss Architects
+            ZwartStaal
           </Link>
           <p className="text-sm leading-[1.75] text-muted-foreground mt-5 max-w-xs">
-            Award-winning architecture studio based in Stockholm and Copenhagen, shaping spaces
-            across Scandinavia since 2003.
+            Hoogwaardige zwarte stalen producten op maat gemaakt in Nederland. Stalen deuren,
+            tafelpoten, fotolijsten en wanddecoratie sinds 2018.
           </p>
         </div>
 
         <div className="md:col-span-3 md:col-start-7">
           <p className="text-[11px] tracking-[0.3em] uppercase text-muted-foreground/50 mb-5">
-            Navigation
+            Navigatie
           </p>
           <div className="flex flex-col gap-3">
             {footerLinks.map((link) => (
@@ -68,10 +68,10 @@ export function Footer() {
 
       <div className="flex flex-col md:flex-row items-start md:items-center justify-between pt-8 border-t border-border gap-4">
         <p className="text-[11px] tracking-[0.1em] text-muted-foreground/50">
-          {"Voss Architects. All rights reserved."}
+          {"ZwartStaal. Alle rechten voorbehouden."}
         </p>
         <p className="text-[11px] tracking-[0.1em] text-muted-foreground/50">
-          Stockholm & Copenhagen
+          Rotterdam & Ridderkerk
         </p>
       </div>
     </footer>

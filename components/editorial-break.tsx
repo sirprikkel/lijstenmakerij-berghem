@@ -16,8 +16,8 @@ export function EditorialBreak() {
           }`}
         >
           <img
-            src="https://images.unsplash.com/photo-1431576901776-e539bd916ba2?w=1400&q=80"
-            alt="Architectural detail of modern building with dramatic light and shadow"
+            src="/editorial-stalen-deur.jpg"
+            alt="Zwart stalen deur in modern interieur"
             className="w-full aspect-[16/10] object-cover grayscale hover:grayscale-0 transition-all duration-1000"
           />
         </div>
@@ -29,10 +29,10 @@ export function EditorialBreak() {
         >
           <div className="w-10 h-px bg-foreground/20 mb-8" />
           <blockquote className="text-xl md:text-2xl lg:text-[1.65rem] font-extralight leading-[1.35] tracking-tight text-foreground text-balance">
-            {'"'}Architecture should speak of its time and place, but yearn for timelessness.{'"'}
+            {'"'}Zwart staal is tijdloos — het voegt karakter toe aan elke ruimte en wordt mooier naarmate het ouder wordt.{'"'}
           </blockquote>
           <p className="text-[11px] tracking-[0.3em] uppercase text-muted-foreground mt-8">
-            Erik Voss, Founding Partner
+            Jan de Vries, Oprichter
           </p>
         </div>
       </div>

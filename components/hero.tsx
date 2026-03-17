@@ -15,9 +15,12 @@ export function Hero() {
     <section ref={ref} className="relative h-screen flex flex-col justify-end overflow-hidden">
       {/* Background */}
       <div className="absolute inset-0 z-0">
-        <img
-          src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?w=1920&q=80"
-          alt="Modern concrete building with geometric facade"
+        <video
+          src="/hero-video.mp4"
+          autoPlay
+          muted
+          loop
+          playsInline
           className={`w-full h-full object-cover transition-transform duration-[2s] ease-out ${
             visible ? "scale-100" : "scale-110"
           }`}
@@ -34,7 +37,7 @@ export function Hero() {
             }`}
           >
             <p className="text-[11px] tracking-[0.3em] uppercase text-background/50">
-              Est. 2003 — Stockholm & Copenhagen
+              Est. 2018 — Nederland
             </p>
           </div>
 
@@ -44,11 +47,11 @@ export function Hero() {
             }`}
           >
             <h1 className="text-[clamp(2.25rem,6vw,5.5rem)] font-extralight leading-[1.05] tracking-[-0.03em] text-background text-balance">
-              Architecture that shapes
+              Zwart staal dat
               <br className="hidden md:block" />
-              how we experience
+              uw interieur
               <br className="hidden md:block" />
-              the world
+              transformeert
             </h1>
           </div>
         </div>
@@ -60,7 +63,7 @@ export function Hero() {
         >
           <div className="w-12 h-px bg-background/30" />
           <span className="text-[11px] tracking-[0.2em] uppercase text-background/40">
-            Scroll to explore
+            Scroll om te ontdekken
           </span>
         </div>
       </div>

@@ -6,32 +6,32 @@ import { useScrollReveal } from "@/hooks/use-scroll-reveal"
 
 const projects = [
   {
-    title: "Nordheim Residence",
-    category: "Residential",
+    title: "Stalen Schuifdeuren",
+    category: "Interieur",
     year: "2024",
-    location: "Oslo, Norway",
-    image: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1200&q=80",
+    location: "Amsterdam",
+    image: "/project-schuifdeuren.jpg",
   },
   {
-    title: "The Lund Pavilion",
-    category: "Cultural",
+    title: "Stalen Taatsdeuren",
+    category: "Interieur",
     year: "2023",
-    location: "Lund, Sweden",
-    image: "https://images.unsplash.com/photo-1545558014-8692077e9b5c?w=1200&q=80",
+    location: "Rotterdam",
+    image: "/project-taatsdeuren.webp",
   },
   {
-    title: "Aalto Commercial Tower",
-    category: "Commercial",
+    title: "Zwart Stalen Fotolijsten",
+    category: "Decoratie",
     year: "2023",
-    location: "Helsinki, Finland",
-    image: "https://images.unsplash.com/photo-1486325212027-8081e485255e?w=1200&q=80",
+    location: "Utrecht",
+    image: "/project-fotolijsten.webp",
   },
   {
-    title: "Bergman Cultural Centre",
-    category: "Cultural",
+    title: "Metalen Wanddecoratie",
+    category: "Decoratie",
     year: "2022",
-    location: "Copenhagen, Denmark",
-    image: "https://images.unsplash.com/photo-1511818966892-d7d671e672a2?w=1200&q=80",
+    location: "Den Haag",
+    image: "/project-wanddecoratie.webp",
   },
 ]
 
@@ -52,7 +52,7 @@ function ProjectCard({ project, index }: { project: typeof projects[0]; index: n
       <div className="overflow-hidden">
         <img
           src={project.image || "/placeholder.svg"}
-          alt={`${project.title} - ${project.category} project in ${project.location}`}
+          alt={`${project.title} - ${project.category} in ${project.location}`}
           className={`w-full aspect-[4/3] object-cover transition-all duration-[800ms] ease-out ${
             hovered ? "scale-[1.04]" : "scale-100"
           }`}
@@ -86,7 +86,7 @@ export function ProjectsSection() {
   const { ref, isVisible } = useScrollReveal(0.05)
 
   return (
-    <section id="projects" className="px-6 py-28 md:px-12 lg:px-20 md:py-36">
+    <section id="producten" className="px-6 py-28 md:px-12 lg:px-20 md:py-36">
       <div
         ref={ref}
         className={`flex flex-col md:flex-row md:items-end justify-between mb-20 pb-6 border-b border-border transition-all duration-700 ${
@@ -95,14 +95,14 @@ export function ProjectsSection() {
       >
         <div>
           <p className="text-[11px] tracking-[0.3em] uppercase text-muted-foreground mb-3">
-            Selected Work
+            Uitgelicht Werk
           </p>
           <h2 className="text-3xl md:text-[2.75rem] font-extralight tracking-tight text-foreground">
-            Projects
+            Producten
           </h2>
         </div>
         <span className="text-[11px] tracking-[0.15em] text-muted-foreground/50 mt-4 md:mt-0">
-          ({String(projects.length).padStart(2, "0")}) Projects
+          ({String(projects.length).padStart(2, "0")}) Producten
         </span>
       </div>
 

@@ -6,23 +6,23 @@ import { useScrollReveal } from "@/hooks/use-scroll-reveal"
 const entries = [
   {
     date: "Jan 2026",
-    title: "Nordheim Residence Shortlisted for the Nordic Architecture Prize",
-    tag: "News",
+    title: "ZwartStaal levert maatwerk stalen deuren voor Villa Amsterdam-Zuid",
+    tag: "Nieuws",
   },
   {
     date: "Dec 2025",
-    title: "On Materiality: A Conversation with Studio Voss",
+    title: "Over Vakmanschap: Een Gesprek met ZwartStaal",
     tag: "Interview",
   },
   {
     date: "Nov 2025",
-    title: "The Lund Pavilion Published in Architectural Review",
-    tag: "Press",
+    title: "Nieuwe Collectie Industriële Fotolijsten Gelanceerd",
+    tag: "Product",
   },
   {
     date: "Oct 2025",
-    title: "Designing for Northern Light: Lessons from 20 Years of Practice",
-    tag: "Essay",
+    title: "Trends in Zwart Staal: Van Industrieel naar Tijdloos",
+    tag: "Blog",
   },
 ]
 
@@ -60,7 +60,7 @@ export function JournalSection() {
   const { ref, isVisible } = useScrollReveal(0.05)
 
   return (
-    <section id="journal" className="px-6 py-28 md:px-12 lg:px-20 md:py-36">
+    <section id="nieuws" className="px-6 py-28 md:px-12 lg:px-20 md:py-36">
       <div
         ref={ref}
         className={`mb-20 pb-6 border-b border-border transition-all duration-700 ${
@@ -68,10 +68,10 @@ export function JournalSection() {
         }`}
       >
         <p className="text-[11px] tracking-[0.3em] uppercase text-muted-foreground mb-3">
-          News & Writing
+          Nieuws & Blog
         </p>
         <h2 className="text-3xl md:text-[2.75rem] font-extralight tracking-tight text-foreground">
-          Journal
+          Nieuws
         </h2>
       </div>
 

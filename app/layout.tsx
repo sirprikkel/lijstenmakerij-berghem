@@ -7,8 +7,8 @@ import './globals.css'
 const inter = Inter({ subsets: ['latin'], variable: '--font-inter' })
 
 export const metadata: Metadata = {
-  title: 'Voss Architects — Contemporary Architecture & Design',
-  description: 'Award-winning architecture studio specializing in residential, cultural, and commercial projects. Shaping spaces that define how we live.',
+  title: 'ZwartStaal — Hoogwaardige Zwarte Stalen Producten',
+  description: 'Specialist in maatwerk zwart stalen deuren, tafelpoten, fotolijsten en wanddecoratie. Vakmanschap uit Nederland sinds 2018.',
 }
 
 export const viewport: Viewport = {
@@ -21,7 +21,7 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="en" className={inter.variable}>
+    <html lang="nl" className={inter.variable}>
       <body className="font-sans antialiased">{children}</body>
     </html>
   )
