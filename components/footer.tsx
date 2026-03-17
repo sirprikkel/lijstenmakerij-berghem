@@ -2,16 +2,16 @@ import Link from "next/link"
 
 const footerLinks = [
   { label: "Diensten", href: "#diensten" },
+  { label: "Prijzen", href: "#prijzen" },
   { label: "Over Ons", href: "#over-ons" },
-  { label: "Werkwijze", href: "#werkwijze" },
   { label: "Galerij", href: "#galerij" },
   { label: "Contact", href: "#contact" },
 ]
 
 const socialLinks = [
-  { label: "Instagram", href: "#" },
-  { label: "LinkedIn", href: "#" },
-  { label: "Pinterest", href: "#" },
+  { label: "Facebook", href: "https://www.facebook.com/lijstenmakerijberghem/" },
+  { label: "Instagram", href: "https://www.instagram.com/lijstenmakerberghem/" },
+  { label: "LinkedIn", href: "https://www.linkedin.com/in/joachim-van-dijk-38b134181/" },
 ]
 
 export function Footer() {

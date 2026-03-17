@@ -6,8 +6,8 @@ import { Menu, X } from "lucide-react"
 
 const navLinks = [
   { label: "Diensten", href: "#diensten" },
+  { label: "Prijzen", href: "#prijzen" },
   { label: "Over Ons", href: "#over-ons" },
-  { label: "Werkwijze", href: "#werkwijze" },
   { label: "Galerij", href: "#galerij" },
   { label: "Contact", href: "#contact" },
 ]
@@ -47,9 +47,13 @@ export function Navigation() {
 
         <div className="hidden md:flex items-center gap-10">
           {navLinks.map((link) => (
-            <Link
+            <a
               key={link.label}
               href={link.href}
+              onClick={(e) => {
+                e.preventDefault()
+                document.querySelector(link.href)?.scrollIntoView({ behavior: "smooth" })
+              }}
               className={`text-[11px] tracking-[0.15em] uppercase transition-colors duration-500 hover:opacity-100 ${
                 scrolled
                   ? "text-muted-foreground hover:text-foreground"
@@ -57,7 +61,7 @@ export function Navigation() {
               }`}
             >
               {link.label}
-            </Link>
+            </a>
           ))}
         </div>
 
@@ -79,15 +83,19 @@ export function Navigation() {
       >
         <div className="flex flex-col px-6 py-10 gap-6">
           {navLinks.map((link, i) => (
-            <Link
+            <a
               key={link.label}
               href={link.href}
-              onClick={() => setIsOpen(false)}
+              onClick={(e) => {
+                e.preventDefault()
+                setIsOpen(false)
+                document.querySelector(link.href)?.scrollIntoView({ behavior: "smooth" })
+              }}
               className="text-2xl font-light tracking-tight text-foreground hover:text-muted-foreground transition-colors duration-300"
               style={{ transitionDelay: `${i * 50}ms` }}
             >
               {link.label}
-            </Link>
+            </a>
           ))}
         </div>
       </div>

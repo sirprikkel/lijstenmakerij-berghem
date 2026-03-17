@@ -1,6 +1,7 @@
 import { Navigation } from "@/components/navigation"
 import { Hero } from "@/components/hero"
 import { ProjectsSection } from "@/components/projects-section"
+import { PricingSection } from "@/components/pricing-section"
 import { StudioSection } from "@/components/studio-section"
 import { EditorialBreak } from "@/components/editorial-break"
 import { ApproachSection } from "@/components/approach-section"
@@ -14,6 +15,7 @@ export default function Page() {
       <Navigation />
       <Hero />
       <ProjectsSection />
+      <PricingSection />
       <EditorialBreak />
       <StudioSection />
       <ApproachSection />
